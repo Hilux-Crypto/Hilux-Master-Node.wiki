@@ -7,28 +7,41 @@ Sentinel is implemented as a Python application that binds to a local version Hi
 
 This guide covers installing Sentinel onto an existing  Masternode in Ubuntu 18.04.
 
-Installation
-1. Install Prerequisites
+**Installation**
+**1. Install Prerequisites**
+
 Make sure Python version 2.7.x or above is installed:
 
-python --version
+`python --version`
+
 Update system packages and ensure virtualenv is installed:
 
-$ sudo apt-get update
-$ sudo apt-get -y install python-virtualenv
-Make sure the local LumoCash daemon running is at least version 1.0.x
+`sudo apt-get update`
 
-$  hilux-cli getinfo | grep version
-2. Install Sentinel
+`sudo apt-get -y install python-virtualenv`
+
+Make sure the local hilux daemon running is at least version 1.1.x
+
+  `hilux-cli getinfo | grep version`
+
+
+****2. Install Sentinel****
+
+
 Clone the Sentinel repo and install Python dependencies.
 
-$ git clone https://github.com/Hilux-Crypto/Sentinel.git sentinel && cd sentinel
-$ virtualenv ./venv
-$ ./venv/bin/pip install -r requirements.txt
-3. Set up Cron
+ `git clone https://github.com/Hilux-Crypto/Sentinel.git sentinel && cd sentinel`
+
+ `virtualenv ./venv`
+
+ `./venv/bin/pip install -r requirements.txt`
+
+**3. Set up Cron**
+
 Set up a crontab entry to call Sentinel every minute:
 
-$ crontab -e
+`crontab -e`
+
 In the crontab editor, add the lines below, replacing '/home/YOURUSERNAME/sentinel' to the path where you cloned sentinel to:
 
 * * * * * cd /home/YOURUSERNAME/sentinel && ./venv/bin/python bin/sentinel.py >/dev/null 2>&1
@@ -37,7 +50,8 @@ An alternative (non-default) path to the hilux.conf file can be specified in sen
 
 hilux_conf=/path/to/Hilux.conf
 
-Troubleshooting
+**Troubleshooting**
+
 To view debug output, set the SENTINEL_DEBUG environment variable to anything non-zero, then run the script manually:
 
 $ SENTINEL_DEBUG=1 ./venv/bin/python bin/sentinel.py
