@@ -10,23 +10,41 @@ We generate and changethe masternode key
 `nano /root/.hiluxcore/hilux.conf`
 
 `# JSONRPC`
+
 rpcuser=your rcp use
+
 rpcpassword=your password
+
 rpcallowip=127.0.0.1
+
 masternodeaddr=my external ip:port
+
 bind=127.0.0.4
+
 bind=1,2,3,4 yourfirst external ip or the ip rgister to the node 
+
 externalip= 1,2,3,4 the ip we write before`
+
 rpcport=9945
+
 discover=0
+
 rpcallowip=127.0.0.1
+
 listen=1
+
 server=1
+
 daemon=1
+
 logtimestamps=1
+
 maxconnections=256
+
 masternode=1
+
 staking=1
+
 masternodeprivkey= Your masternode private ip`
 
 `#we add some nodes for speed up `
