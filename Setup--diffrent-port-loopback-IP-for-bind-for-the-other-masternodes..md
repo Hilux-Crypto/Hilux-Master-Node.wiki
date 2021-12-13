@@ -65,7 +65,7 @@ masternodeprivkey= Your masternode private ip`
 
 we save and done here.
 
-Second Masternode Setup 
+## Second Masternode Setup 
 
 `nano /root/.hiluxcore2/hilux.conf`
 
