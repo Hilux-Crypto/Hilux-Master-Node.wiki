@@ -44,8 +44,10 @@ Set up a crontab entry to call Sentinel every minute:
 
 In the crontab editor, add the lines below, replacing '/home/YOURUSERNAME/sentinel' to the path where you cloned sentinel to:
 
-* * * * * cd /home/YOURUSERNAME/sentinel && ./venv/bin/python bin/sentinel.py >/dev/null 2>&1
-Configuration
+`cd /home/YOURUSERNAME/sentinel && ./venv/bin/python bin/sentinel.py >/dev/null 2>&1`
+
+**Configuration**
+
 An alternative (non-default) path to the hilux.conf file can be specified in sentinel.conf:
 
 hilux_conf=/path/to/Hilux.conf
