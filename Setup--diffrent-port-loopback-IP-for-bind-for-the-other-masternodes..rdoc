@@ -88,8 +88,8 @@ Second Masternode Setup
 `addnode=185.13.113.250:7979`
 `addnode=188.122.212.138:7979`
 `addnode=192.181.194.213:7979`
-`addnode=51.178.179.75:7979`
-`addnode=94.233.46.4:7979`
+(({`addnode=51.178.179.75:7979`}))
+(({`addnode=94.233.46.4:7979`}))
 
 and done 
 
